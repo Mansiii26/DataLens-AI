@@ -49,9 +49,15 @@ DataLens_AI/
 ├── requirements.txt
 ├── .env.example
 ├── README.md
+├── .streamlit/
+│   └── config.toml
 └── sample_data/
     └── student_performance.csv
 ```
+
+## Appearance customization
+
+The app uses Streamlit's native theme configuration; no custom CSS or JavaScript is required. Edit `.streamlit/config.toml` to change the primary accent, page and widget backgrounds, text, borders, and chart palette. Streamlit applies the theme to its native controls, while Plotly charts use the configured chart colors.
 
 ## 6. Setup instructions (Windows)
 

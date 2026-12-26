@@ -20,30 +20,9 @@ st.set_page_config(
 
 # ---------------- DESIGN ----------------
 
-st.markdown("""
-<style>
-.stApp {background-color:#f5f7fb;}
-.block-container {padding-top:1.5rem;}
-.hero {
-    background:linear-gradient(115deg,#14213d,#315b87);
-    padding:30px;border-radius:16px;color:white;
-    margin-bottom:20px;
-}
-.hero h1 {color:white;}
-.hero p {color:#e1eaf5;}
-div[data-testid="stMetric"] {
-    background:white;padding:15px;border-radius:12px;
-    border:1px solid #e4e9f2;
-}
-</style>
-""", unsafe_allow_html=True)
-
-st.markdown("""
-<div class="hero">
-<h1>🔎 DataLens AI</h1>
-<p>Your intelligent data analysis and insight assistant.</p>
-</div>
-""", unsafe_allow_html=True)
+with st.container(border=True):
+    st.title("DataLens AI", icon=":material/search:")
+    st.caption("Your intelligent data analysis and insight assistant.")
 
 
 # ---------------- FILE HANDLING ----------------
