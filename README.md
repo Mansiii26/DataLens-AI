@@ -1,5 +1,11 @@
 # DataLens AI — AI-Powered Data Analysis & Insight Assistant
 
+## Live demo
+
+Try DataLens AI: https://try-datalens-ai.streamlit.app/
+
+To run the app locally, follow the setup instructions below; Streamlit will provide a local URL, usually `http://localhost:8501`.
+
 ## 1. Project overview
 
 DataLens AI is a Python application that helps users explore spreadsheet data and understand it through visualizations, data-quality checks and an AI question-answering feature.
